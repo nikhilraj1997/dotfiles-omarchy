@@ -1,0 +1,76 @@
+# Ignore git's own internals (safety if ever nested)
+.git/
+.git/**
+
+# Editor / temporary files
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.orig
+.DS_Store
+
+# Generic cache & log directories
+**/cache/
+**/Cache/
+**/Cache_Data/
+**/CacheStorage/
+**/Code Cache/
+**/GPUCache/
+**/blob_storage/
+**/node_modules/
+**/logs/
+**/log/
+**/*.log
+**/*.log.old
+
+# Chromium / Electron style profile noise (VS Code, browsers, etc.)
+**/DawnGraphiteCache/
+**/DawnWebGPUCache/
+**/GrShaderCache/
+**/ShaderCache/
+**/Crashpad/
+**/'Local Storage'/
+**/'Service Worker'/
+**/IndexedDB/
+**/Session Storage/
+**/'Storage Ext'/
+**/'Code Cache'/
+**/DIPS*
+**/Cookies*
+**/WebStorage/
+**/extensions_crx_cache/
+**/'Site Characteristics Database'/
+**/'Safe Browsing'/
+**/segmentation_platform/
+**/ShaderCache/
+
+# LevelDB/SQLite style backing stores that are runtime data
+**/leveldb/
+**/*.ldb
+**/MANIFEST-*
+**/*.sqlite
+**/*.sqlite-shm
+**/*.sqlite-wal
+**/*.db
+**/*.db-journal
+
+# Ignore Chromium config and state directories
+chromium/
+
+# Ignore VS Code config
+Code/
+
+# Binary data and large resources you probably don't want
+**/*.bdic
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.webp
+**/*.mp4
+**/*.mp3
+
+# Stow-specific: ignore its local ignore files from git if you use them
+.stow-local-ignore
