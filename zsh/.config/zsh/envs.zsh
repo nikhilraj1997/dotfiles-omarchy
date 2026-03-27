@@ -6,3 +6,5 @@ export SUDO_EDITOR="$EDITOR"
 export BAT_THEME=ansi
 
 export PATH="$OMARCHY_PATH/bin:$PATH:$HOME/.local/bin"
+
+export PATH="$PATH:$HOME/.vite-plus/bin"

@@ -56,6 +56,9 @@
 **/*.db
 **/*.db-journal
 
+# Ignore ibus
+ibus/
+
 # Ignore Chromium config and state directories
 chromium/
 
